@@ -1,0 +1,6 @@
+{
+  "mode": "hard",
+  "_comment": "mode can be: hard (blocks Write/Edit of code when there is no PLAN.md with Status: approved), warn (warns but does not block), off (disables the gate entirely).",
+  "_comment_always_writable": "Optional: list of glob patterns the gate always lets through, with no approved plan. When the key is absent, the default embedded in gate.sh is used: README.md, CLAUDE.md, docs/*.md and .claude/skills/*. The default does NOT include a catch-all *.md; if your project is documentation-heavy and you want the old behaviour, add \"*.md\" here. Patterns may be project-relative or absolute; an absolute one is the only way to exempt a path outside the project. specs, PLAN.md, SPEC.md and CONSTITUTION.md always pass and do not depend on this list: they are the mechanism for unblocking the gate.",
+  "_example": ["*.md", "*/fixtures/*", "src/*.go"]
+}
